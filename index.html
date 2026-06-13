@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Tienda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav id="navbar">
+        <span class="marca">Carrito de compras</span>
+        <div class="buscador">
+            <input id="input-busqueda" type="search" placeholder="Buscar producto">
+            <button id="btn-busqueda">Buscar</button>
+        </div>
+    </nav>
+
+    <main>
+        <section id="productos">
+            <h2>Productos</h2>
+            <div id="lista-productos">
+
+                <div class="tarjeta-producto" data-nombre="Teclado Mecánico">
+                    <div class="card">
+                        <h5 class="card-titulo">Teclado Mecánico</h5>
+                        <h6 class="card-precio">$120.000</h6>
+                        <p class="card-descripcion">Teclado RGB para programación y gaming.</p>
+                        <button class="btn-agregar" data-nombre="Teclado Mecánico" data-precio="120000">
+                            Agregar al carrito
+                        </button>
+                    </div>
+                </div>
+
+                <div class="tarjeta-producto" data-nombre="Mouse Gamer">
+                    <div class="card">
+                        <h5 class="card-titulo">Mouse Gamer</h5>
+                        <h6 class="card-precio">$80.000</h6>
+                        <p class="card-descripcion">Mouse ergonómico con luces LED.</p>
+                        <button class="btn-agregar" data-nombre="Mouse Gamer" data-precio="80000">
+                            Agregar al carrito
+                        </button>
+                    </div>
+                </div>
+
+                <div class="tarjeta-producto" data-nombre="Monitor 24 pulgadas">
+                    <div class="card">
+                        <h5 class="card-titulo">Monitor 24 pulgadas</h5>
+                        <h6 class="card-precio">$650.000</h6>
+                        <p class="card-descripcion">Monitor Full HD ideal para trabajar.</p>
+                        <button class="btn-agregar" data-nombre="Monitor 24 pulgadas" data-precio="650000">
+                            Agregar al carrito
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+            <p id="sin-resultados" class="oculto">No se encontraron productos.</p>
+        </section>
+
+        <section id="carrito">
+            <h2>Carrito</h2>
+            <div class="card">
+                <ul id="lista-carrito"></ul>
+                <h4 id="total-carrito">Total: $0</h4>
+                <button id="vaciar-carrito">Vaciar carrito</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
